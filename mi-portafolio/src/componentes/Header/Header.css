@@ -1,0 +1,39 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 7%;
+}
+
+.header__brand {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.header__nav {
+  display: flex;
+  gap: 32px;
+}
+
+.header__nav a {
+  color: #a9b4c2;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.header__nav a:hover {
+  color: #ffffff;
+}
+
+.header__linkedin {
+  border: 1px solid #526273;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  transition: background 0.2s ease;
+}
+
+.header__linkedin:hover {
+  background: #263747;
+}
