@@ -1,16 +1,22 @@
-# React + Vite
+# Portafolio Personal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Proyecto desarrollado como práctica y participación en un **curso de Desarrollo Front-End**.
 
-Currently, two official plugins are available:
+El objetivo fue aplicar los conocimientos adquiridos durante el curso mediante la creación de un portafolio personal utilizando tecnologías modernas de desarrollo web.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Tecnologías utilizadas
 
-## React Compiler
+- React
+- JavaScript
+- Bootstrap
+- CSS3
+- Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Objetivos de aprendizaje
 
-## Expanding the ESLint configuration
+- Construcción de interfaces con componentes reutilizables.
+- Diseño adaptable a diferentes dispositivos (Responsive Design).
+- Organización de proyectos con React.
+- Uso de Git y GitHub para el control de versiones.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Nota:** Este proyecto tiene fines educativos y utiliza información de perfil ficticia.
