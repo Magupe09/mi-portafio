@@ -37,3 +37,40 @@
 .header__linkedin:hover {
   background: #263747;
 }
+
+/* Tablets */
+@media (max-width: 768px) {
+  .header {
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px 5%;
+  }
+
+  .header__nav {
+    gap: 20px;
+  }
+}
+
+/* Móviles */
+@media (max-width: 576px) {
+  .header {
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    padding: 24px 16px;
+  }
+
+  .header__nav {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .header__nav a {
+    font-size: 0.9rem;
+  }
+
+  .header__linkedin {
+    padding: 8px 18px;
+  }
+}

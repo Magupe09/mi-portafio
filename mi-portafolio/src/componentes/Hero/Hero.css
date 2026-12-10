@@ -77,3 +77,71 @@
   display: block;
   object-fit: contain;
 }
+
+/* Tablets */
+@media (max-width: 768px) {
+  .hero {
+    min-height: auto;
+    flex-direction: column;
+    text-align: center;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    gap: 30px;
+  }
+
+  .hero__content {
+    max-width: 100%;
+  }
+
+  .hero__image {
+    max-width: 320px;
+  }
+
+  .hero__description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero__skills {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+/* Móviles */
+@media (max-width: 576px) {
+  .hero {
+    padding-top: 25px;
+    padding-bottom: 30px;
+    gap: 25px;
+  }
+
+  .hero__title {
+    font-size: 2.4rem;
+    letter-spacing: -1px;
+  }
+
+  .hero__status {
+    font-size: 0.8rem;
+    margin-bottom: 18px;
+  }
+
+  .hero__image {
+    max-width: 250px;
+  }
+
+  .hero__skills {
+    gap: 8px;
+  }
+
+  .hero__skills span {
+    padding: 7px 12px;
+    font-size: 0.8rem;
+  }
+
+  .hero__description {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-top: 22px;
+  }
+}
